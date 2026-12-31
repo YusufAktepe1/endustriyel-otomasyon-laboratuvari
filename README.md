@@ -3,10 +3,10 @@
 <p align="center"><b>Elektrik ve pano işini sıfırdan, elde aletle ve gerçek iş yaparak öğreten 3D simülatör</b></p>
 
 <p align="center">
-  <a href="video/tanitim.mp4"><img src="gorsel/tanitim.webp" width="100%" alt="Simülatördeki PLC'li pano, kablolama, kasa ve ölçüm sahnelerinden kısa tanıtım"></a>
+  <img src="gorsel/tanitim.webp" width="100%" alt="Simülatördeki PLC'li pano, kablolama, kasa ve ölçüm sahnelerinden kısa tanıtım">
 </p>
 
-<p align="center"><a href="video/tanitim.mp4"><b>▶ Tanıtım videosunu aç</b></a></p>
+<p align="center"><a href="https://github.com/YusufAktepe1/endustriyel-otomasyon-laboratuvari/raw/main/video/tanitim.mp4"><b>⬇ Videoyu yüksek çözünürlükte indir</b></a> (MP4, 4 MB)</p>
 
 > Bu depo tanıtım amaçlıdır, kaynak kodu içermez. Proje geliştirme ve deneme aşamasındadır.
 > Görseller ve video, simülatörün kendi modelleri ve kendi kurduğu sahnelerden Blender'da çekildi; ekran kaydı değildir.
