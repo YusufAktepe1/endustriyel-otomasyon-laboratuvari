@@ -11,13 +11,17 @@
 > Bu depo tanıtım amaçlıdır, kaynak kodu içermez. Proje geliştirme ve deneme aşamasındadır.
 > Görseller ve video, simülatörün kendi modelleri ve kendi kurduğu sahnelerden Blender'da çekildi; ekran kaydı değildir.
 
-**İçindekiler:** [Neden yaptım?](#neden-yaptım) · [Nasıl çalışıyor?](#nasıl-çalışıyor) · [Bugün neler var?](#bugün-neler-var) · [Arıza bulma](#arıza-bulma) · [Yol haritası](#yol-haritası) · [Teknik yapı](#teknik-yapı) · [Hakkımda](#hakkımda)
+**İçindekiler:** [Neden yaptım?](#neden-yaptım) · [Nasıl çalışıyor?](#nasıl-çalışıyor) · [Bugün neler var?](#bugün-neler-var) · [Arıza bulma](#arıza-bulma) · [Yol haritası](#yol-haritası) · [Teknik yapı](#teknik-yapı)
 
 ---
 
 ## Neden yaptım?
 
-Pano işi kitaptan okuyarak öğrenilmiyor: kabloyu soymak, yüksüğü sıkmak, vidayı doğru torkla bağlamak, ölçüp arızayı bulmak gerekiyor. Sahaya çıkmadan önce bu işleri adım adım, yanlış yapınca sonucunu görerek çalışabileceğim bir atölye istedim.
+Elektrik panolarına, donanıma ve otomasyona büyük bir merakım var. Bir panonun kapağı açıldığında her cihazın ne işe yaradığını, her kablonun neden oradan geçtiğini ve bir arızanın nasıl bulunduğunu öğrenmek istiyorum.
+
+Bu işleri gerçek sahada deneyerek öğrenme imkânım olmadı. Ben de beklemek yerine kendi atölyemi yapmak istedim: aleti elime alabileceğim, pano kurup ölçüm yapabileceğim, hata yapınca sonucunu görebileceğim bir simülatör.
+
+Merak ettikçe proje de büyüdü. Bir sigortanın içinde ne olduğu sorusuyla PLC'li bir panonun arızasını aramak artık aynı atölyede. Simülatörün sahanın yerini tutmadığını biliyorum; amacım sahaya hazırlıklı ve doğru soruları sorarak çıkmak.
 
 Bu bir oyun değil. Puan ve seviye yok; **yanlışın sonucu fizikten çıkıyor.** Sigorta atıyor, gevşek uç kayıyor, klemens ısınıyor.
 
@@ -105,9 +109,3 @@ Simülatörde **70'ten fazla gizli arıza** var. Sebebi söylenmez; ölçerek bu
 - **Doğrulama:** 645 otomatik test; teknik değerler üretici belgeleri ve standartlardan kontrol ediliyor
 
 Projeyi **yapay zekâ (Claude) desteğiyle** geliştiriyorum. Kod ve modeller bu destekle yazılıyor; neyin, hangi sırayla ve hangi ölçüde yapılacağına ben karar veriyor, simülatörü deneyip düzeltmeleri yönlendiriyorum.
-
-## Hakkımda
-
-Ben **Yusuf Aktepe**. Elektrik-elektronik teknikeri olarak çalışmak, pano ve otomasyon işini sahada ustalarından öğrenerek yetişmek istiyorum.
-
-Projeyi canlı göstermemi isterseniz GitHub profilimden ulaşabilirsiniz: [@YusufAktepe1](https://github.com/YusufAktepe1)
